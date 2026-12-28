@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320">
+<defs>
+<linearGradient id="sky" x2="1" y2="1"><stop stop-color="#302878"/><stop offset=".54" stop-color="#9175ed"/><stop offset="1" stop-color="#ffab91"/></linearGradient>
+<linearGradient id="sea" x2="1" y2=".3"><stop stop-color="#152555"/><stop offset="1" stop-color="#447bd6"/></linearGradient>
+<clipPath id="frame"><rect width="1000" height="320" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1000" height="320" fill="url(#sky)"/>
+<circle cx="805" cy="112" r="62" fill="#ffe0bc"/>
+<path fill="#5746ab" d="M0 200Q290 355 625 210T1030 93V330H0Z"/>
+<path fill="url(#sea)" d="M0 32C260 31 341 405 770 206Q930 122 1010 170V330H0Z"/>
+<path fill="#131d49" d="M0 130C350 70 450 445 890 230L1010 193V330H0Z"/>
+<rect x="55" y="52" width="609" height="232" rx="17" fill="#100e32" opacity=".32"/>
+<rect x="52" y="42" width="609" height="232" rx="17" fill="#101426" fill-opacity=".94" stroke="#b7b4dc"/>
+<path stroke="#38394f" d="M52 88H661"/>
+<circle cx="79" cy="65" r="7" fill="#ff605c"/><circle cx="102" cy="65" r="7" fill="#ffbd44"/><circle cx="125" cy="65" r="7" fill="#00ca4e"/>
+<g font-family="DejaVu Sans Mono,monospace">
+<text x="295" y="71" fill="#cbcde3" font-size="17">~ / terminal</text>
+<text x="83" y="137" fill="#82e6cd" font-size="23">❯ whoami</text>
+<text x="81" y="192" fill="#f5f4ff" font-size="44" font-weight="bold">nycollaslevinski</text>
+<text x="83" y="241" fill="#82e6cd" font-size="23">❯</text>
+<rect x="111" y="221" width="12" height="24" fill="#c1aeff"/>
+</g></g></svg>
