@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="490" viewBox="0 0 1200 490" role="img" aria-label="Nyck, Linux e eletrônica. Abrir o desktop interativo.">
+<defs>
+<radialGradient id="glow"><stop stop-color="#3b7538"/><stop offset=".62" stop-color="#123522"/><stop offset="1" stop-color="#071411"/></radialGradient>
+<linearGradient id="wire" x2="1" y2=".35"><stop stop-color="#62ffc7"/><stop offset=".5" stop-color="#e5ff75"/><stop offset="1" stop-color="#53dd91"/></linearGradient>
+<pattern id="dots" width="21" height="21" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#bdffd8" opacity=".19"/></pattern>
+<clipPath id="frame"><rect width="1200" height="490" rx="28"/></clipPath>
+<style>
+@keyframes spin{to{transform:rotate(360deg)}}.spin{animation:spin 48s linear infinite;transform-origin:0px 0px}
+@media(prefers-reduced-motion:reduce){.spin{animation:none}}
+</style>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="490" fill="#071411"/><ellipse cx="888" cy="245" rx="546" ry="434" fill="url(#glow)"/><path fill="url(#dots)" d="M0 0H1200V490H0Z"/>
+<g transform="translate(891 245)">
+<g fill="none" stroke="#bfffab" stroke-opacity=".26"><circle r="221" stroke-dasharray="1 8"/><circle r="269"/><circle r="321" stroke-dasharray="3 11"/></g>
+<g class="spin">
+<ellipse transform="rotate(0.00) translate(143.0 0) rotate(0.00)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(3.46) translate(147.7 0) rotate(5.19)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(6.92) translate(152.2 0) rotate(10.38)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(10.38) translate(156.5 0) rotate(15.58)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(13.85) translate(160.2 0) rotate(20.77)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(17.31) translate(163.5 0) rotate(25.96)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(20.77) translate(166.0 0) rotate(31.15)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(24.23) translate(167.8 0) rotate(36.35)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(27.69) translate(168.8 0) rotate(41.54)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(31.15) translate(169.0 0) rotate(46.73)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(34.62) translate(168.2 0) rotate(51.92)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(38.08) translate(166.7 0) rotate(57.12)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(41.54) translate(164.4 0) rotate(62.31)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(45.00) translate(161.4 0) rotate(67.50)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(48.46) translate(157.8 0) rotate(72.69)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(51.92) translate(153.7 0) rotate(77.88)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(55.38) translate(149.2 0) rotate(83.08)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(58.85) translate(144.6 0) rotate(88.27)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(62.31) translate(139.9 0) rotate(93.46)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(65.77) translate(135.3 0) rotate(98.65)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(69.23) translate(130.9 0) rotate(103.85)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(72.69) translate(127.0 0) rotate(109.04)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(76.15) translate(123.5 0) rotate(114.23)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(79.62) translate(120.7 0) rotate(119.42)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(83.08) translate(118.7 0) rotate(124.62)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(86.54) translate(117.4 0) rotate(129.81)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(90.00) translate(117.0 0) rotate(135.00)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(93.46) translate(117.4 0) rotate(140.19)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(96.92) translate(118.7 0) rotate(145.38)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(100.38) translate(120.7 0) rotate(150.58)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(103.85) translate(123.5 0) rotate(155.77)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(107.31) translate(127.0 0) rotate(160.96)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(110.77) translate(130.9 0) rotate(166.15)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(114.23) translate(135.3 0) rotate(171.35)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(117.69) translate(139.9 0) rotate(176.54)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(121.15) translate(144.6 0) rotate(181.73)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(124.62) translate(149.2 0) rotate(186.92)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(128.08) translate(153.7 0) rotate(192.12)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(131.54) translate(157.8 0) rotate(197.31)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(135.00) translate(161.4 0) rotate(202.50)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(138.46) translate(164.4 0) rotate(207.69)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(141.92) translate(166.7 0) rotate(212.88)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(145.38) translate(168.2 0) rotate(218.08)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(148.85) translate(169.0 0) rotate(223.27)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(152.31) translate(168.8 0) rotate(228.46)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(155.77) translate(167.8 0) rotate(233.65)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(159.23) translate(166.0 0) rotate(238.85)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(162.69) translate(163.5 0) rotate(244.04)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(166.15) translate(160.2 0) rotate(249.23)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(169.62) translate(156.5 0) rotate(254.42)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(173.08) translate(152.2 0) rotate(259.62)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(176.54) translate(147.7 0) rotate(264.81)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(180.00) translate(143.0 0) rotate(270.00)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(183.46) translate(138.3 0) rotate(275.19)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(186.92) translate(133.8 0) rotate(280.38)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(190.38) translate(129.5 0) rotate(285.58)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(193.85) translate(125.8 0) rotate(290.77)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(197.31) translate(122.5 0) rotate(295.96)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(200.77) translate(120.0 0) rotate(301.15)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(204.23) translate(118.2 0) rotate(306.35)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(207.69) translate(117.2 0) rotate(311.54)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(211.15) translate(117.0 0) rotate(316.73)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(214.62) translate(117.8 0) rotate(321.92)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(218.08) translate(119.3 0) rotate(327.12)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(221.54) translate(121.6 0) rotate(332.31)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(225.00) translate(124.6 0) rotate(337.50)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(228.46) translate(128.2 0) rotate(342.69)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(231.92) translate(132.3 0) rotate(347.88)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(235.38) translate(136.8 0) rotate(353.08)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(238.85) translate(141.4 0) rotate(358.27)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(242.31) translate(146.1 0) rotate(363.46)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(245.77) translate(150.7 0) rotate(368.65)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(249.23) translate(155.1 0) rotate(373.85)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(252.69) translate(159.0 0) rotate(379.04)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(256.15) translate(162.5 0) rotate(384.23)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(259.62) translate(165.3 0) rotate(389.42)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(263.08) translate(167.3 0) rotate(394.62)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(266.54) translate(168.6 0) rotate(399.81)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(270.00) translate(169.0 0) rotate(405.00)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(273.46) translate(168.6 0) rotate(410.19)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(276.92) translate(167.3 0) rotate(415.38)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(280.38) translate(165.3 0) rotate(420.58)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(283.85) translate(162.5 0) rotate(425.77)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(287.31) translate(159.0 0) rotate(430.96)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(290.77) translate(155.1 0) rotate(436.15)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(294.23) translate(150.7 0) rotate(441.35)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(297.69) translate(146.1 0) rotate(446.54)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(301.15) translate(141.4 0) rotate(451.73)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(304.62) translate(136.8 0) rotate(456.92)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(308.08) translate(132.3 0) rotate(462.12)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(311.54) translate(128.2 0) rotate(467.31)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(315.00) translate(124.6 0) rotate(472.50)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(318.46) translate(121.6 0) rotate(477.69)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(321.92) translate(119.3 0) rotate(482.88)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(325.38) translate(117.8 0) rotate(488.08)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(328.85) translate(117.0 0) rotate(493.27)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(332.31) translate(117.2 0) rotate(498.46)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(335.77) translate(118.2 0) rotate(503.65)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(339.23) translate(120.0 0) rotate(508.85)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(342.69) translate(122.5 0) rotate(514.04)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(346.15) translate(125.8 0) rotate(519.23)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(349.62) translate(129.5 0) rotate(524.42)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(353.08) translate(133.8 0) rotate(529.62)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+<ellipse transform="rotate(356.54) translate(138.3 0) rotate(534.81)" rx="89" ry="44" fill="#0a251a" fill-opacity=".18" stroke="url(#wire)" stroke-width="1.55"/>
+</g>
+<path d="M-34 22V-21L-14 -21L16 8V-21H34V22H14L-16 -7V22Z" fill="#dbff87" transform="skewX(-14)"/>
+</g>
+<g font-family="monospace" font-size="17" letter-spacing="2" fill="#b9d7cb">
+<g transform="translate(62 57)"><circle r="7" fill="#ff7868"/><circle cx="24" r="7" fill="#ffce68"/><circle cx="48" r="7" fill="#a7eb77"/></g>
+<text x="150" y="63">nyck@fedora ~</text>
+<text x="55" y="237" font-family="Arial, sans-serif" font-weight="bold" font-size="155" letter-spacing="-9" fill="#f3fff5">Nyck<tspan fill="#c3fc76">.</tspan></text>
+<text x="64" y="303" font-family="Arial, sans-serif" font-size="29" letter-spacing="0" fill="#cae1d8">Linux, redes e eletrônica.</text>
+<g id="launch"><rect x="63" y="372" width="246" height="62" rx="31" fill="#ceff84"/><path d="M89 394l10 9-10 9m16 0h12" fill="none" stroke="#082018" stroke-width="3"/><text x="133" y="410" font-family="Arial,sans-serif" font-size="21" font-weight="bold" letter-spacing="0" fill="#082018">Abrir desktop</text></g>
+</g></g></svg>
